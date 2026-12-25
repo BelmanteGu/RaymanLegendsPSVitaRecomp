@@ -32,7 +32,7 @@ Touch controls, a launcher in the game's own look, achievements and cloud saves.
 | | |
 |:---:|:---:|
 | <img src="docs/media/01.jpg" alt="A level with the touch controls"><br><sub>A level with the touch controls</sub> | <img src="docs/media/02.jpg" alt="The first forest"><br><sub>The first forest</sub> |
-| <img src="docs/media/03.jpg" alt="The gallery"><br><sub>The gallery</sub> | <img src="docs/media/04.jpg" alt="The port's menu over the game"><br><sub>The port's menu over the game</sub> |
+| <img src="docs/media/03.jpg" alt="The gallery"><br><sub>The gallery</sub> | <img src="docs/media/04.jpg" alt="The main gallery"><br><sub>The main gallery</sub> |
 
 </div>
 
